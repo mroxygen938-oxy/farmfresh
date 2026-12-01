@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 228 100% 99%;
+    --foreground: 215 40% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 40% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 40% 12%;
+    --primary: 147 100% 15%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 146 100% 22%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 221 100% 97%;
+    --muted-foreground: 120 7% 27%;
+    --accent: 221 100% 95%;
+    --accent-foreground: 147 100% 15%;
+    --destructive: 0 75% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 112 10% 77%;
+    --input: 221 100% 95%;
+    --ring: 147 100% 15%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 215 28% 8%;
+    --foreground: 210 40% 96%;
+    --card: 215 24% 11%;
+    --card-foreground: 210 40% 96%;
+    --popover: 215 24% 11%;
+    --popover-foreground: 210 40% 96%;
+    --primary: 142 68% 45%;
+    --primary-foreground: 147 100% 8%;
+    --secondary: 145 55% 22%;
+    --secondary-foreground: 142 75% 92%;
+    --muted: 215 20% 16%;
+    --muted-foreground: 215 15% 68%;
+    --accent: 215 20% 18%;
+    --accent-foreground: 210 40% 96%;
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 20% 20%;
+    --input: 215 20% 18%;
+    --ring: 142 68% 45%;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+  }
+
+  body {
+    @apply bg-surface text-on-surface font-body-md antialiased;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
