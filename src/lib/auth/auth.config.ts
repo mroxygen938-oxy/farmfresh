@@ -2,6 +2,7 @@ import type { NextAuthConfig } from "next-auth";
 import type { UserRole } from "@prisma/client";
 
 export const authConfig = {
+  trustHost: true,
   pages: {
     signIn: "/sign-in",
     error: "/sign-in",

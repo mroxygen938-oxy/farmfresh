@@ -87,7 +87,7 @@ export async function uploadAsset(
   }
 
   // Default: Local filesystem storage under public/uploads/<folder>/
-  const baseDir = path.join(process.cwd(), process.env.LOCAL_UPLOAD_DIR || "public/uploads", folder);
+  const baseDir = path.join(/*turbopackIgnore: true*/ process.cwd(), process.env.LOCAL_UPLOAD_DIR || "public/uploads", folder);
   await fs.mkdir(baseDir, { recursive: true });
   const targetPath = path.join(baseDir, safeName);
   await fs.writeFile(targetPath, buffer);
